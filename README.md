@@ -60,6 +60,6 @@ pytest tests/
 | S1 | Cadrage, état de l'art, vérification initiale de PaySim | Terminé |
 | S2 | Audit complet, contrat de variables, partitions temporelles, fiche protocole, concordance (48/48 OK), prevalence par jour | Termine, fiche protocole en attente de validation du Pr. MESTARI |
 | S3 | Référence E0 (XGBoost A et B, régression logistique), note générée automatiquement | Terminé, résultats dans `reports/e0/` et `docs/note_s3_E0.md` |
-| S4 | Variables relationnelles causales sur G<t (E1) | Code, tests de causalité et notebook prêts, résultats à produire (notebook 05) |
-| S5 | GraphSAGE avec classification des arêtes (E2) | À venir |
+| S4 | Variables relationnelles causales sur G<t (E1) | Exécuté (notebook 05) : AP test 0,549 contre 0,344 pour E0 B, origine du gain à expliquer |
+| S5 | Ablation de E1 et GraphSAGE avec classification des arêtes (E2) | Code, tests et notebook prêts (notebook 06), résultats à produire |
 | S6 | Comparaison E0, E1, E2, ablations, analyse des erreurs | À venir |

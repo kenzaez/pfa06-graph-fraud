@@ -7,7 +7,8 @@ Ce registre sert a savoir ce qui a ete regarde sur le test, quand, et ce qui est
 | N | Moment | Quoi | Resultats vus | Decision prise depuis |
 |---|--------|------|---------------|------------------------|
 | 1 | S3, novembre 2026, avant l'avis du 17/11 | E0 : XGBoost et regression logistique, scenarios A et B, populations principale et secondaire, tous les indicateurs de `reports/e0/resultats_e0.csv`, matrices au seuil gele, AP par jour, sans jour 31 | AP test XGBoost A 0,9996 et B 0,3437, regression logistique A 0,2572 et B 0,1149 | Scenario B retenu comme reference principale pour E1 et E2 |
-| 2 | S3 bis, notebook 04 | Rejeu de E0 avec sauvegarde des scores, top K quotidien corrige, AP sans un jour, calibration, ablation du solde | A remplir apres execution du notebook | Aucune pour l'instant |
+| 2 | S3 bis, notebook 04 | Rejeu de E0 avec sauvegarde des scores, top K quotidien corrige, AP sans un jour, calibration, ablation du solde | Rejeu identique (memes AP, ecart maximal 0,0). Ablation XGBoost sur le test : type et montant 0,3375, avec `oldbalanceOrg` 0,9552, avec les deux variables derivees 0,9996. Calibration XGBoost B : score moyen 0,0146 pour un taux observe de 0,0323 | Aucune |
+| 3 | S4, 30/11/2026, notebook 05 sur Kaggle | E1 : XGBoost B plus 19 variables causales du graphe, memes lignes que E0 B, AP globale, par jour, selon l'historique | AP test XGBoost 0,5486 contre 0,3437 pour E0 B (sans jour 31 : 0,5262 contre 0,3283), regression logistique 0,3205 contre 0,1149. Gain positif sur les six jours utiles. Reglages E1 choisis sur la validation : sous echantillonnage 10 %, profondeur 6, taux 0,1, 38 arbres | Aucune. Ablation par groupe de variables prevue en S5 avant toute conclusion sur l'origine du gain |
 
 Le test n'est donc plus un test dont aucun resultat n'est connu pour E0.
 
