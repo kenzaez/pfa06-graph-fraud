@@ -47,8 +47,6 @@ def caracteristiques(df):
     dist_o = table_cumulee(pairs_premiere.o.to_numpy(), pairs_premiere.step.to_numpy(), {"n": np.ones(len(pairs_premiere))})
     dist_d = table_cumulee(pairs_premiere.d.to_numpy(), pairs_premiere.step.to_numpy(), {"n": np.ones(len(pairs_premiere))})
     tab_pair = table_cumulee(pair, step, {"n": un})
-    tous = pd.concat([pd.DataFrame({"acct": o, "step": step}), pd.DataFrame({"acct": d, "step": step})])
-    tous = tous.groupby("acct").step.agg(list)
     derniere = pd.concat([pd.DataFrame({"acct": o, "step": step}), pd.DataFrame({"acct": d, "step": step})])
     derniere = derniere.groupby(["acct", "step"], sort=False).size().reset_index(name="c")
     derniere["dernier"] = derniere["step"]
