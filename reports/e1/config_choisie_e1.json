@@ -1,0 +1,11 @@
+{
+  "desequilibre": "sous_ech_10pct",
+  "taux_cible": 0.1,
+  "lignes_train": 50070,
+  "max_depth": 6,
+  "learning_rate": 0.1,
+  "scale_pos_weight": 1.0,
+  "n_arbres": 38,
+  "ap_val": 0.47134999447582204,
+  "temps_fit_s": 3.6500200339999083
+}

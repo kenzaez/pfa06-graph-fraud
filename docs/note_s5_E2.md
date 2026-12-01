@@ -37,3 +37,11 @@ Limite connue : quand un compte a plus de K operations dans le passe, le choix e
 ## 5. Fichiers
 
 `src/e2.py`, `src/ablation_e1.py`, `src/comparaison_e0_e1_e2.py`, `tests/test_e2.py`, `notebooks/06_s5_ablation_e1_et_e2.ipynb`.
+
+## 6. Resultats (notebook 06, 01/12/2026)
+
+AP sur le test, TRANSFER et CASH_OUT, memes transactions : E0 B 0,3437, E1 0,5486, E2 0,3668. Validation : 0,2928, 0,4713, 0,2593. Sans jour 31 : 0,3283, 0,5262, 0,3336.
+
+Ablation de E1 : le seul indicateur « le beneficiaire a un historique » donne 0,5374 contre 0,5489 pour E1 (0,3379 sans variables de graphe). Emetteur, paire et fenetre de 24 steps : aucun gain. Sur le test, 11,7 % des transactions vers un beneficiaire sans historique sont des fraudes, contre 1,4 % avec historique.
+
+Lecture : le gain de E1 vient d'un indicateur simple, probablement lie a la facon dont PaySim choisit les beneficiaires des fraudes. E2 n'est pas demontre meilleur que E0 B (mieux sur le test, moins bien sur la validation, mitige selon les jours) et reste nettement en dessous de E1. E2 est un premier modele peu regle. A faire : reference XGBoost avec le seul indicateur, E2 sans statistiques de contrepartie, variation du nombre de voisins.
