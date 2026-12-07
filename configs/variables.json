@@ -26,6 +26,14 @@
     "E1": [
       "type",
       "amount"
+    ],
+    "E0plus": [
+      "type",
+      "amount"
+    ],
+    "E0plus_cpt": [
+      "type",
+      "amount"
     ]
   },
   "derivees": {
@@ -52,5 +60,16 @@
     "fenetre_steps": 24,
     "regle": "evenements des steps strictement avant le step de la transaction, tous types, aucune etiquette, arete cible exclue",
     "colonnes_prefixe": "g_"
+  },
+  "graphe_scenarios": {
+    "E1": "tout",
+    "E0plus": [
+      "g_dest_a_historique"
+    ],
+    "E0plus_cpt": [
+      "g_dest_entrant_n",
+      "g_dest_contreparties_dist",
+      "g_dest_a_historique"
+    ]
   }
 }

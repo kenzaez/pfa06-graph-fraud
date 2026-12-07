@@ -46,9 +46,10 @@ def matrice(df, scenario):
             X[d] = df.oldbalanceOrg - df.amount
         elif d == "ratio_montant_solde":
             X[d] = df.amount / (df.oldbalanceOrg + 1)
-    if scenario == "E1":
-        gcols = [c for c in df.columns if c.startswith("g_")]
-        assert gcols, "colonnes du graphe absentes : appeler graphe_causal.ajouter(df) avant"
+    choix = VARS.get("graphe_scenarios", {}).get(scenario)
+    if choix is not None:
+        gcols = [c for c in df.columns if c.startswith("g_")] if choix == "tout" else list(choix)
+        assert gcols and all(c in df.columns for c in gcols), "colonnes du graphe absentes : appeler graphe_causal.ajouter(df) avant"
         for c in gcols:
             X[c] = df[c].astype(float)
     interdit = set(VARS["excluded"]) | {VARS["target"], VARS["time_column"]} | set(VARS["graph_ids"])

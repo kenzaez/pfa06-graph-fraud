@@ -76,3 +76,12 @@ def caracteristiques(df):
 def ajouter(df):
     g = caracteristiques(df)
     return pd.concat([df.drop(columns=[c for c in NOMS if c in df.columns]), g], axis=1)
+
+
+def indicateur_historique(df):
+    codes, _ = pd.factorize(pd.concat([df.nameOrig, df.nameDest], ignore_index=True))
+    n = len(df)
+    step = df.step.to_numpy().astype(np.int64)
+    premier = pd.Series(np.concatenate([step, step])).groupby(codes).min()
+    vu = premier.reindex(codes[n:]).to_numpy()
+    return pd.Series((vu < step).astype(float), index=df.index, name="g_dest_a_historique")

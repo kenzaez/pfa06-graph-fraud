@@ -40,7 +40,9 @@ pfa06-graph-fraud/
 5. Exécuter `notebooks/03_e0_xgboost.ipynb` : référence E0 et génération de `docs/note_s3_E0.md`.
 6. Exécuter `notebooks/04_e0_rejeu_diagnostics.ipynb` : rejeu de E0, scores sauvegardés, top K quotidien corrigé, calibration, ablation du solde, manifeste.
 7. Exécuter `notebooks/05_e1_graphe_causal.ipynb` : tests de causalité, variables du graphe sur le passé, E1 et comparaison à E0 B.
-8. Lancer les tests du protocole : `pytest tests/`
+8. Exécuter `notebooks/06_s5_ablation_e1_et_e2.ipynb` : ablation de E1 et GraphSAGE causal (E2).
+9. Exécuter `notebooks/07_s7_e0plus_flux_calibration_erreurs_couts.ipynb` : E0+, comparaison appariée, flux d'alertes, calibration, erreurs, audit de E2, coûts, manifeste.
+10. Lancer les tests du protocole : `pytest tests/`
 
 En ligne de commande :
 
@@ -62,4 +64,5 @@ pytest tests/
 | S3 | Référence E0 (XGBoost A et B, régression logistique), note générée automatiquement | Terminé, résultats dans `reports/e0/` et `docs/note_s3_E0.md` |
 | S4 | Variables relationnelles causales sur G<t (E1) | Exécuté (notebook 05) : AP test 0,549 contre 0,344 pour E0 B, gain dû presque entièrement à l'indicateur « bénéficiaire déjà vu » (ablation, S5) |
 | S5 | Ablation de E1 et GraphSAGE avec classification des arêtes (E2) | Exécuté (notebook 06) : E2 AP test 0,367 (E0 B 0,344, E1 0,549), pas de supériorité démontrée sur E0 B |
-| S6 | Comparaison E0, E1, E2, ablations, analyse des erreurs | À venir |
+| S6 | E0+ (indicateur « bénéficiaire déjà vu » seul), comparaison appariée E0 B, E0+, E1, E2, tests causaux archivés, manifeste | Code et tests prêts, exécution dans le notebook 07 |
+| S7 | Flux d'alertes à capacité limitée, calibration sans ajustement sur le test, analyse d'erreurs, audit de E2, coûts complets | Flux et calibration exécutés sur les prédictions de E0 B, E1 et E2 (`docs/note_s7.md`), le reste dans le notebook 07 |
