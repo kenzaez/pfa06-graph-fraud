@@ -1,0 +1,8 @@
+{
+  "plateforme": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "coeurs_cpu": 4,
+  "ram_go": 31.3,
+  "torch": "2.11.0+cpu",
+  "gpu": false
+}

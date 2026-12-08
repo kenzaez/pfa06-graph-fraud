@@ -1,0 +1,74 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /kaggle/working/pfa06-graph-fraud
+plugins: anyio-4.15.1, langsmith-0.14.12, platformdirs-4.13.5, typeguard-4.6.0
+collecting ... collected 32 items
+
+tests/test_causalite.py::test_evenement_futur_sans_effet_sur_le_passe PASSED [  3%]
+tests/test_causalite.py::test_frontieres_partitions PASSED               [  6%]
+tests/test_causalite.py::test_permutation_des_lignes_et_meme_step PASSED [  9%]
+tests/test_causalite.py::test_etiquettes_jamais_utilisees PASSED         [ 12%]
+tests/test_causalite.py::test_compte_nouveau_sans_historique_et_arete_cible_exclue PASSED [ 15%]
+tests/test_causalite.py::test_petite_trajectoire_a_la_main PASSED        [ 18%]
+tests/test_e2.py::test_voisins_strictement_avant PASSED                  [ 21%]
+tests/test_e2.py::test_evenement_futur_sans_effet PASSED                 [ 25%]
+tests/test_e2.py::test_etiquettes_inutilisees PASSED                     [ 28%]
+tests/test_e2.py::test_permutation_des_lignes PASSED                     [ 31%]
+tests/test_e2.py::test_apprend_un_signal_simple_et_est_deterministe PASSED [ 34%]
+tests/test_e2.py::test_ablation_e1_tourne_sur_petit_jeu PASSED           [ 37%]
+tests/test_e2.py::test_comparaison_trois_modeles PASSED                  [ 40%]
+tests/test_s7.py::test_indicateur_historique_identique_au_graphe_complet PASSED [ 43%]
+tests/test_s7.py::test_matrice_e0plus_garde_les_bonnes_colonnes PASSED   [ 46%]
+tests/test_s7.py::test_e0plus_ne_lit_pas_les_etiquettes PASSED           [ 50%]
+tests/test_s7.py::test_e0plus_ajout_d_un_evenement_futur_sans_effet PASSED [ 53%]
+tests/test_s7.py::test_flux_exemple_a_la_main PASSED                     [ 56%]
+tests/test_s7.py::test_flux_ordre_des_lignes_sans_effet_et_capacite_respectee PASSED [ 59%]
+tests/test_s7.py::test_seuil_gele_ne_depend_que_de_la_validation PASSED  [ 62%]
+tests/test_s7.py::test_resume_flux_coherent PASSED                       [ 65%]
+tests/test_s7.py::test_correction_prior_identite_et_monotonie PASSED     [ 68%]
+tests/test_s7.py::test_ece_nul_si_parfaitement_calibre_et_positif_sinon PASSED [ 71%]
+tests/test_s7.py::test_calibration_isotone_n_utilise_pas_les_etiquettes_du_test PASSED [ 75%]
+tests/test_s7.py::test_calibration_resume_colonnes PASSED                [ 78%]
+tests/test_s7.py::test_erreurs_les_sous_groupes_se_recomposent PASSED    [ 81%]
+tests/test_s7.py::test_erreurs_exemples_sans_identifiants_de_comptes PASSED [ 84%]
+tests/test_s7.py::test_comparaison_exige_les_memes_lignes PASSED         [ 87%]
+tests/test_s7.py::test_e0plus_tourne_et_ecrit_les_fichiers PASSED        [ 90%]
+tests/test_s7.py::test_couts_tourne_sur_petit_jeu PASSED                 [ 93%]
+tests/test_s7.py::test_audit_e2_petit_jeu PASSED                         [ 96%]
+tests/test_s7.py::test_manifeste_liste_les_sorties_et_les_empreintes PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:64
+  /usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:85
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:85
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:85
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:85
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:85
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:85
+  /usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:89
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:89
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:89
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:89
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:89
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:89
+  /usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+../../../usr/local/lib/python3.13/dist-packages/matplotlib/_mathtext.py:45
+  /usr/local/lib/python3.13/dist-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+tests/test_s7.py::test_e0plus_tourne_et_ecrit_les_fichiers
+tests/test_s7.py::test_e0plus_tourne_et_ecrit_les_fichiers
+  /usr/local/lib/python3.13/dist-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.
+    opt_res = optimize.minimize(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 32 passed, 16 warnings in 20.22s =======================

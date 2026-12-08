@@ -1,0 +1,25 @@
+{
+  "K": 4,
+  "taux_cible": 0.1,
+  "batch": 512,
+  "max_epochs": 40,
+  "patience": 5,
+  "dropout": 0.1,
+  "weight_decay": 1e-05,
+  "voisin_stats": true,
+  "seed": 42,
+  "lr": 0.003,
+  "hidden": 64,
+  "ap_val": 0.2637684506375016,
+  "epoques": 21,
+  "temps_fit_s": 24.30398678779602,
+  "device": "cpu",
+  "grille": {
+    "lr": [
+      0.003
+    ],
+    "hidden": [
+      64
+    ]
+  }
+}

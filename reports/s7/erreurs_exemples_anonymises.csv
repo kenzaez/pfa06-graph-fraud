@@ -1,0 +1,21 @@
+idx,day,type,dest_historique,orig_historique,montant_classe,rang_E0_B,rang_E0plus,rang_E0plus_cpt,rang_E1,rang_E2,sorte
+6347931,29,CASH_OUT,dest connu,orig nouveau,2,16157.0,11768.0,16975.0,21635.0,11173.0,fraude la moins bien classee
+6311774,29,CASH_OUT,dest connu,orig nouveau,2,13799.0,9573.0,9023.0,17975.0,9425.0,fraude la moins bien classee
+6347176,29,CASH_OUT,dest connu,orig nouveau,2,10859.0,14251.0,17106.0,17606.0,17545.0,fraude la moins bien classee
+6296740,29,CASH_OUT,dest connu,orig nouveau,2,22063.0,18446.0,18422.0,17166.0,15649.0,fraude la moins bien classee
+6339138,29,CASH_OUT,dest connu,orig nouveau,3,22040.0,13650.0,9185.0,16988.0,11055.0,fraude la moins bien classee
+6303116,29,CASH_OUT,dest connu,orig nouveau,2,13338.0,10015.0,9550.0,16158.0,9289.0,fraude la moins bien classee
+6349215,29,CASH_OUT,dest connu,orig nouveau,3,16635.0,11983.0,18277.0,16049.0,14047.0,fraude la moins bien classee
+6302451,29,CASH_OUT,dest connu,orig nouveau,1,13288.0,10588.0,18632.0,15801.0,10616.0,fraude la moins bien classee
+6328878,29,CASH_OUT,dest nouveau,orig nouveau,3,23238.0,5288.0,5065.0,15541.0,3931.0,fraude la moins bien classee
+6296580,29,CASH_OUT,dest connu,orig nouveau,2,18331.0,12515.0,15610.0,15014.0,17482.0,fraude la moins bien classee
+6242269,25,TRANSFER,dest nouveau,orig nouveau,3,16.0,10.0,10.0,10.0,8.0,faux positif le mieux classe
+6251494,25,TRANSFER,dest nouveau,orig nouveau,3,75.0,13.0,13.0,14.0,27.0,faux positif le mieux classe
+6247076,25,TRANSFER,dest nouveau,orig nouveau,0,48.0,15.0,15.0,15.0,2.0,faux positif le mieux classe
+6241046,25,CASH_OUT,dest connu,orig nouveau,3,10.0,43.0,28.0,17.0,944.0,faux positif le mieux classe
+6254255,25,TRANSFER,dest nouveau,orig nouveau,0,154.0,19.0,27.0,18.0,3.0,faux positif le mieux classe
+6250473,25,CASH_OUT,dest connu,orig nouveau,3,11.0,44.0,41.0,19.0,415.0,faux positif le mieux classe
+6245238,25,TRANSFER,dest nouveau,orig nouveau,3,230.0,38.0,17.0,20.0,113.0,faux positif le mieux classe
+6246091,25,TRANSFER,dest nouveau,orig nouveau,0,101.0,20.0,23.0,21.0,6.0,faux positif le mieux classe
+6249127,25,TRANSFER,dest nouveau,orig nouveau,0,105.0,21.0,24.0,22.0,7.0,faux positif le mieux classe
+6253762,25,TRANSFER,dest nouveau,orig nouveau,0,191.0,40.0,26.0,23.0,10.0,faux positif le mieux classe

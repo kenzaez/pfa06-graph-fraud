@@ -1,3 +1,4 @@
+import json
 import sys
 from pathlib import Path
 
@@ -228,3 +229,22 @@ def test_manifeste_liste_les_sorties_et_les_empreintes(tmp_path):
     assert "reports/s7/x.csv" in m["sorties_sha256"]
     assert len(m["sorties_sha256"]["reports/s7/x.csv"]) == 64
     assert (tmp_path / "reports" / "manifest_s7.json").exists()
+
+
+def test_taux_effectif_sans_sous_echantillonnage():
+    from src import s7
+    pi = s7.prevalence_train()
+    assert s7.taux_effectif({"taux_cible": 0.1, "scale_pos_weight": 1}) == 0.1
+    assert s7.taux_effectif({"taux_cible": None, "scale_pos_weight": 1}) == pytest.approx(pi)
+    assert s7.taux_effectif({"taux_cible": None, "scale_pos_weight": 7.0}) > pi
+    p = np.array([0.2, 0.5])
+    assert np.allclose(calibration.correction_prior(p, s7.taux_effectif({"taux_cible": None, "scale_pos_weight": 1}), pi), p)
+
+
+def test_taux_echantillon_lit_une_config_sans_taux_cible(tmp_path):
+    from src import s7
+    (tmp_path / "e0plus").mkdir()
+    (tmp_path / "e0plus" / "config_choisie_e0plus.json").write_text(
+        json.dumps({"E0plus": {"taux_cible": None, "scale_pos_weight": 5.0}, "E0plus_cpt": {"taux_cible": 0.05}}))
+    r = s7.taux_echantillon(["E0plus", "E0plus_cpt"], racine=tmp_path)
+    assert 0 < r["E0plus"] < 1 and r["E0plus_cpt"] == 0.05

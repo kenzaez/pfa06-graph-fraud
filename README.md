@@ -64,5 +64,5 @@ pytest tests/
 | S3 | Référence E0 (XGBoost A et B, régression logistique), note générée automatiquement | Terminé, résultats dans `reports/e0/` et `docs/note_s3_E0.md` |
 | S4 | Variables relationnelles causales sur G<t (E1) | Exécuté (notebook 05) : AP test 0,549 contre 0,344 pour E0 B, gain dû presque entièrement à l'indicateur « bénéficiaire déjà vu » (ablation, S5) |
 | S5 | Ablation de E1 et GraphSAGE avec classification des arêtes (E2) | Exécuté (notebook 06) : E2 AP test 0,367 (E0 B 0,344, E1 0,549), pas de supériorité démontrée sur E0 B |
-| S6 | E0+ (indicateur « bénéficiaire déjà vu » seul), comparaison appariée E0 B, E0+, E1, E2, tests causaux archivés, manifeste | Code et tests prêts, exécution dans le notebook 07 |
-| S7 | Flux d'alertes à capacité limitée, calibration sans ajustement sur le test, analyse d'erreurs, audit de E2, coûts complets | Flux et calibration exécutés sur les prédictions de E0 B, E1 et E2 (`docs/note_s7.md`), le reste dans le notebook 07 |
+| S6 | E0+ (indicateur « bénéficiaire déjà vu » seul), comparaison appariée E0 B, E0+, E1, E2, tests causaux archivés, manifeste | Exécuté dans le notebook 07, résultats dans `reports/e0plus/` et `reports/s7/` |
+| S7 | Flux d'alertes à capacité limitée, calibration sans ajustement sur le test, analyse d'erreurs, audit de E2, coûts complets | Terminé, `docs/note_s7.md` : E0+ fait aussi bien que E1 (AP test 0,5520 contre 0,5486), E2 n'est pas montré meilleur que E0 B |

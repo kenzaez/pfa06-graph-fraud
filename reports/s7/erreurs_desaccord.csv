@@ -1,0 +1,5 @@
+cas,fraudes,dont_dest_nouveau,dont_transfer
+fraudes dans top K de E0_B seulement,33,5,0
+fraudes dans top K de E1 seulement,292,279,279
+fraudes dans les deux,712,457,353
+fraudes dans aucun,617,310,195

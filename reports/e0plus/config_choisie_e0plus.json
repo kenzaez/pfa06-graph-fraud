@@ -1,0 +1,24 @@
+{
+  "E0plus": {
+    "desequilibre": "naturel_spw",
+    "taux_cible": null,
+    "lignes_train": 2624611,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "scale_pos_weight": 523.1883363291392,
+    "n_arbres": 50,
+    "ap_val": 0.47003645179279246,
+    "temps_fit_s": 13.346451192999893
+  },
+  "E0plus_cpt": {
+    "desequilibre": "sous_ech_10pct",
+    "taux_cible": 0.1,
+    "lignes_train": 50070,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "scale_pos_weight": 1.0,
+    "n_arbres": 94,
+    "ap_val": 0.46951215885642306,
+    "temps_fit_s": 1.707311794999896
+  }
+}

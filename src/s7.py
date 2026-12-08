@@ -15,18 +15,26 @@ def prevalence_train():
     return float(r.fraudes) / float(r.transactions)
 
 
+def taux_effectif(cfg):
+    if cfg.get("taux_cible") is not None:
+        return float(cfg["taux_cible"])
+    o = float(cfg.get("scale_pos_weight") or 1.0) * prevalence_train() / (1 - prevalence_train())
+    return o / (1 + o)
+
+
 def taux_echantillon(modeles, racine=None):
     racine = Path(racine) if racine else ROOT / "reports"
     cfg = {}
     for m in modeles:
         if m == "E0_B":
-            cfg[m] = json.loads((racine / "e0" / "config_choisie.json").read_text())["B"]["taux_cible"]
+            c = json.loads((racine / "e0" / "config_choisie.json").read_text())["B"]
         elif m == "E1":
-            cfg[m] = json.loads((racine / "e1" / "config_choisie_e1.json").read_text())["taux_cible"]
+            c = json.loads((racine / "e1" / "config_choisie_e1.json").read_text())
         elif m == "E2":
-            cfg[m] = json.loads((racine / "e2" / "config_choisie_e2.json").read_text())["taux_cible"]
+            c = json.loads((racine / "e2" / "config_choisie_e2.json").read_text())
         else:
-            cfg[m] = json.loads((racine / "e0plus" / "config_choisie_e0plus.json").read_text())[m]["taux_cible"]
+            c = json.loads((racine / "e0plus" / "config_choisie_e0plus.json").read_text())[m]
+        cfg[m] = taux_effectif(c)
     return cfg
 
 
