@@ -1,0 +1,27 @@
+{
+  "objet": "evaluation confirmatoire unique sur une cohorte jamais consultee",
+  "statut": "brouillon a valider par l'encadrant",
+  "cohorte": {
+    "choix_prefere": "nouveau corpus de transferts horodates reliant des comptes, avec etiquettes et provenance documentees",
+    "choix_de_repli": "nouvelle realisation PaySim, graine et parametres independants, teste la stabilite dans le simulateur et pas la validite bancaire",
+    "interdit": "recycler un morceau du test deja observe ou de la validation",
+    "empreinte_avant_ouverture": "fichier, sha256, nombre de lignes, intervalle de temps, empreinte des identifiants",
+    "etiquettes": "non lues avant gel, scores calcules d'abord et archives"
+  },
+  "modeles_figes": {
+    "E0_B": "configs et poids de reports/e0 (S7)",
+    "E0plus": "reports/e0plus/config_choisie_e0plus.json, cle E0plus",
+    "E1": "reports/e1/config_choisie_e1.json",
+    "E2": "variante choisie sur validation uniquement dans reports/e2_budgets",
+    "cellules_4": "taux train lisses, ordre fige en validation",
+    "MLP": "variante choisie sur validation uniquement"
+  },
+  "metrique_principale": "AP",
+  "metriques_secondaires": ["rappel et precision aux budgets K=100, 250, 500", "flux a seuil gele sur validation", "Brier et ECE apres isotone ajustee sur validation"],
+  "gain_minimal_pertinent_ap": 0.01,
+  "comparaisons_prevues": [["E0_B", "E0plus"], ["E0plus", "E1"], ["E0plus", "E2"], ["E0plus", "cellules_4"], ["E0plus", "MLP_hist"]],
+  "statistique": "ecarts d'AP apparies par bloc temporel (jour), bootstrap par blocs et permutation de signes, a regarder seulement si au moins 10 blocs",
+  "regle_de_lecture": "ne pas lire une absence de significativite comme une equivalence",
+  "nombre_de_consultations": 1,
+  "gel": {"statut": "propose", "date_utc": null, "valide_par": null, "sha256_protocole": null}
+}

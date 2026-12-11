@@ -51,3 +51,9 @@ Le test n'est donc plus un test dont aucun resultat n'est connu pour E0, E1 ni E
 * `docs/protocole_s7.md` fixe avant execution : E0+ avec la meme grille que E0 B et E1, la regle de lecture d'un ecart (meme signe sur validation, test avec et sans jour 31 et les six jours utiles), les trois politiques d'alerte, les versions de calibration, les sous groupes d'erreurs, les six variantes de l'audit de E2 et la regle de lecture de la dispersion entre graines.
 * Aucun reglage de E0+ n'est choisi sur le test. Les calibrateurs et les seuils sont ajustes sur la validation seulement.
 * Les resultats du flux et de la calibration de E0 B, E1 et E2 avaient ete calcules quand le protocole a ete ecrit : ils sont declares dans la consultation 5. La consultation 6 (08/12/2026) regroupe E0+, la comparaison appariee, les erreurs et l'audit de E2, et refait le flux et la calibration a cinq modeles.
+
+## 6. S8 (protocole du 10/12/2026, apres l'expertise du bilan S7)
+
+* `docs/protocole_s8.md` fixe avant execution : baseline a quatre cellules (et variante a douze cellules avec le montant), MLP transactionnel sans agregation (deux variantes), budgets d'optimisation de E2 (trois variantes, cinq graines, choix sur validation seulement), ecarts d'AP apparies par jour avec bootstrap par blocs et permutation de signes, marge pratique de 0,01.
+* Consultation 7 (a dater au lancement du notebook 08) : les nouveaux modeles (cellules, MLP, variantes de E2) produisent des scores de test, et la comparaison relit les predictions de test des modeles de S7. Elle est declaree exploratoire comme les six premieres. Aucun reglage n'est choisi sur le test.
+* L'ancien test ne peut pas redevenir vierge. L'evaluation confirmatoire (A8) est reservee a une nouvelle cohorte, protocole dans `configs/protocole_confirmatoire.json`, a geler apres validation du prof. Gel et ouverture passent par `src/gel.py` et le registre `docs/registre_cohorte_confirmatoire.jsonl`.

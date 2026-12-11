@@ -42,7 +42,8 @@ pfa06-graph-fraud/
 7. Exécuter `notebooks/05_e1_graphe_causal.ipynb` : tests de causalité, variables du graphe sur le passé, E1 et comparaison à E0 B.
 8. Exécuter `notebooks/06_s5_ablation_e1_et_e2.ipynb` : ablation de E1 et GraphSAGE causal (E2).
 9. Exécuter `notebooks/07_s7_e0plus_flux_calibration_erreurs_couts.ipynb` : E0+, comparaison appariée, flux d'alertes, calibration, erreurs, audit de E2, coûts, manifeste.
-10. Lancer les tests du protocole : `pytest tests/`
+10. Exécuter `notebooks/08_s8_causalite_baselines_blocs_budgets.ipynb` : tests de causalité, quatre cellules, MLP, écarts par blocs, budgets de E2, manifeste et archive.
+11. Lancer les tests du protocole : `pytest tests/`
 
 En ligne de commande :
 
@@ -66,3 +67,4 @@ pytest tests/
 | S5 | Ablation de E1 et GraphSAGE avec classification des arêtes (E2) | Exécuté (notebook 06) : E2 AP test 0,367 (E0 B 0,344, E1 0,549), pas de supériorité démontrée sur E0 B |
 | S6 | E0+ (indicateur « bénéficiaire déjà vu » seul), comparaison appariée E0 B, E0+, E1, E2, tests causaux archivés, manifeste | Exécuté dans le notebook 07, résultats dans `reports/e0plus/` et `reports/s7/` |
 | S7 | Flux d'alertes à capacité limitée, calibration sans ajustement sur le test, analyse d'erreurs, audit de E2, coûts complets | Terminé, `docs/note_s7.md` : E0+ fait aussi bien que E1 (AP test 0,5520 contre 0,5486), E2 n'est pas montré meilleur que E0 B |
+| S8 | Réponse à l'expertise S7 : tests d'invariance causale, baseline quatre cellules, MLP sans agrégation, budgets de E2, écarts par blocs, archive, protocole confirmatoire | Code et notebook 08 prêts, `docs/protocole_s8.md`, à exécuter |
