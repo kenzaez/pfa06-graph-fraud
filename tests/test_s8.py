@@ -8,10 +8,11 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "tests"))
 
 from src import archive, blocs, causalite_audit, e2_budgets, gel, graphe_causal, quatre_cellules
 from src.features import prepare
-from tests.test_s7 import jeu
+from test_s7 import jeu
 
 
 def test_audit_causalite_e1_e2_indicateur():

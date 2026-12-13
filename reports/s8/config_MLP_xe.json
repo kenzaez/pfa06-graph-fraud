@@ -1,0 +1,23 @@
+{
+  "taux_cible": 0.1,
+  "batch": 512,
+  "max_epochs": 40,
+  "patience": 5,
+  "dropout": 0.1,
+  "weight_decay": 1e-05,
+  "seed": 42,
+  "lr": 0.001,
+  "hidden": 64,
+  "ap_val": 0.3067070339108737,
+  "temps_fit_s": 5.316417217254639,
+  "grille": {
+    "lr": [
+      0.001,
+      0.003
+    ],
+    "hidden": [
+      32,
+      64
+    ]
+  }
+}

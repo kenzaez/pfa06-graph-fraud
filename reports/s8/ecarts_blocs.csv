@@ -1,0 +1,13 @@
+partition,A,B,blocs,ecart_moyen,ic95_bas,ic95_haut,jours_B_gagne,p_permutation_signes,marge,decision,alerte
+val,E0_B,E0plus,7,0.18755744570300617,0.1621389760276387,0.21037992169626615,7,0.015625,0.01,B meilleur que A d'au moins la marge,moins de 10 blocs : intervalle tres fragile
+val,E0plus,E1,7,0.0032527201225321617,-0.004320101553117113,0.009017173510968535,5,0.375,0.01,differences sous la marge (pas une preuve d'equivalence),moins de 10 blocs : intervalle tres fragile
+val,E0plus,E2,7,-0.2044794058974835,-0.21610015488022064,-0.19249235246642118,0,0.015625,0.01,A meilleur que B d'au moins la marge,moins de 10 blocs : intervalle tres fragile
+val,E0plus,cellules_4,7,-0.32792119131561437,-0.34612692307230963,-0.30675591724478973,0,0.015625,0.01,A meilleur que B d'au moins la marge,moins de 10 blocs : intervalle tres fragile
+val,E0plus,MLP_hist,7,0.005534411942715518,-0.0027737489102578816,0.012865462309383633,4,0.265625,0.01,indecis,moins de 10 blocs : intervalle tres fragile
+val,E0_B,E2,7,-0.01692196019447734,-0.04301519554575584,0.010124402137778234,2,0.265625,0.01,indecis,moins de 10 blocs : intervalle tres fragile
+test,E0_B,E0plus,6,0.18471606243393382,0.14462890739535578,0.2256477753814837,6,0.03125,0.01,B meilleur que A d'au moins la marge,moins de 10 blocs : intervalle tres fragile
+test,E0plus,E1,6,-0.002877082757361732,-0.009020901372446405,0.0024739252621072405,2,0.40625,0.01,differences sous la marge (pas une preuve d'equivalence),moins de 10 blocs : intervalle tres fragile
+test,E0plus,E2,6,-0.17957629748826784,-0.21605052679905587,-0.14261351733795924,0,0.03125,0.01,A meilleur que B d'au moins la marge,moins de 10 blocs : intervalle tres fragile
+test,E0plus,cellules_4,6,-0.3191973158000433,-0.3424748486149147,-0.29636009992979956,0,0.03125,0.01,A meilleur que B d'au moins la marge,moins de 10 blocs : intervalle tres fragile
+test,E0plus,MLP_hist,6,0.004259188560764765,-0.002719913340842132,0.010379948127378783,4,0.3125,0.01,indecis,moins de 10 blocs : intervalle tres fragile
+test,E0_B,E2,6,0.005139764945666018,-0.07155284974576344,0.07689420761400605,3,0.96875,0.01,indecis,moins de 10 blocs : intervalle tres fragile
