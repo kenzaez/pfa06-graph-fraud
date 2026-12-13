@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DOSSIERS = ["reports/e0", "reports/e0plus", "reports/e1", "reports/e2", "reports/e2_audit", "reports/s7", "models"]
+DOSSIERS = ["reports/e0", "reports/e0plus", "reports/e1", "reports/e2", "reports/e2_audit", "reports/s7", "reports/s8", "reports/e2_budgets", "models"]
 SUFFIXES = (".csv", ".gz", ".json", ".pt", ".joblib", ".png", ".txt")
 
 
@@ -41,7 +41,7 @@ def construire(chemin_donnees=None, racine=None):
     for d in DOSSIERS:
         for p in sorted((racine / d).rglob("*")):
             if p.is_file() and p.suffix in SUFFIXES:
-                m["sorties_sha256"][str(p.relative_to(racine))] = sha(p)
+                m["sorties_sha256"][p.relative_to(racine).as_posix()] = sha(p)
     return m
 
 

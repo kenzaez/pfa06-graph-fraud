@@ -43,7 +43,7 @@ def manifeste(chemin_donnees):
         "sorties_sha256": {},
     }
     for p in sorted(list(OUT.glob("predictions_*.csv.gz")) + list(OUT.glob("*.csv")) + list((ROOT / "models").glob("e0_*"))):
-        sortie["sorties_sha256"][str(p.relative_to(ROOT))] = hash_fichier(p)
+        sortie["sorties_sha256"][p.relative_to(ROOT).as_posix()] = hash_fichier(p)
     (ROOT / "reports" / "manifest_e0.json").write_text(json.dumps(sortie, indent=2))
     return sortie
 
